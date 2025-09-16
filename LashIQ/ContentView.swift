@@ -1,24 +1,21 @@
-//
-//  ContentView.swift
-//  LashIQ
-//
-//  Created by Daniel Phillippe on 2025-09-16.
-//
-
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+  var body: some View {
+    TabView {
+      FaceScanScreen()
+        .tabItem { Label("Face Scan", systemImage: "camera.viewfinder") }
+
+      LashMapScreen()
+        .tabItem { Label("Lash Map", systemImage: "eye") } // swap to "eyebrow" if available
+
+      ClientsScreen()
+        .tabItem { Label("Clients", systemImage: "person.2") }
+
+      BookingScreen()
+        .tabItem { Label("Booking", systemImage: "calendar") }
     }
+  }
 }
 
-#Preview {
-    ContentView()
-}
+#Preview { ContentView() }

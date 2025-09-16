@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		30F5C0DF2E79A35200E917C0 /* UIStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F5C0DE2E79A35200E917C0 /* UIStyle.swift */; };
+		30F5C0E12E79A48400E917C0 /* FaceScanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F5C0E02E79A48400E917C0 /* FaceScanScreen.swift */; };
+		30F5C0E32E79A49100E917C0 /* LashMapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F5C0E22E79A49100E917C0 /* LashMapScreen.swift */; };
+		30F5C0E52E79A4A000E917C0 /* ClientsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F5C0E42E79A4A000E917C0 /* ClientsScreen.swift */; };
+		30F5C0E72E79A4AD00E917C0 /*  BookingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F5C0E62E79A4AD00E917C0 /*  BookingScreen.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		30F5C0C22E79A0E900E917C0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +35,11 @@
 		30F5C0B32E79A0E700E917C0 /* LashIQ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LashIQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		30F5C0C12E79A0E900E917C0 /* LashIQTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LashIQTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		30F5C0CB2E79A0E900E917C0 /* LashIQUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LashIQUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		30F5C0DE2E79A35200E917C0 /* UIStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIStyle.swift; sourceTree = "<group>"; };
+		30F5C0E02E79A48400E917C0 /* FaceScanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceScanScreen.swift; sourceTree = "<group>"; };
+		30F5C0E22E79A49100E917C0 /* LashMapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LashMapScreen.swift; sourceTree = "<group>"; };
+		30F5C0E42E79A4A000E917C0 /* ClientsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientsScreen.swift; sourceTree = "<group>"; };
+		30F5C0E62E79A4AD00E917C0 /*  BookingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " BookingScreen.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +88,11 @@
 		30F5C0AA2E79A0E700E917C0 = {
 			isa = PBXGroup;
 			children = (
+				30F5C0E62E79A4AD00E917C0 /*  BookingScreen.swift */,
+				30F5C0E42E79A4A000E917C0 /* ClientsScreen.swift */,
+				30F5C0E22E79A49100E917C0 /* LashMapScreen.swift */,
+				30F5C0E02E79A48400E917C0 /* FaceScanScreen.swift */,
+				30F5C0DE2E79A35200E917C0 /* UIStyle.swift */,
 				30F5C0B52E79A0E700E917C0 /* LashIQ */,
 				30F5C0C42E79A0E900E917C0 /* LashIQTests */,
 				30F5C0CE2E79A0E900E917C0 /* LashIQUITests */,
@@ -236,6 +254,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30F5C0E52E79A4A000E917C0 /* ClientsScreen.swift in Sources */,
+				30F5C0E32E79A49100E917C0 /* LashMapScreen.swift in Sources */,
+				30F5C0E72E79A4AD00E917C0 /*  BookingScreen.swift in Sources */,
+				30F5C0DF2E79A35200E917C0 /* UIStyle.swift in Sources */,
+				30F5C0E12E79A48400E917C0 /* FaceScanScreen.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
